@@ -26,19 +26,19 @@ Partial Class Form1
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label3 = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
-        Me.txtTitle = New System.Windows.Forms.TextBox()
-        Me.txtArtist = New System.Windows.Forms.TextBox()
+        Me.TextBox1 = New System.Windows.Forms.TextBox()
+        Me.TextBox2 = New System.Windows.Forms.TextBox()
         Me.ComboBox1 = New System.Windows.Forms.ComboBox()
         Me.btnAddArtwork = New System.Windows.Forms.Button()
-        Me.Button2 = New System.Windows.Forms.Button()
-        Me.Button3 = New System.Windows.Forms.Button()
-        Me.numPrice = New System.Windows.Forms.NumericUpDown()
+        Me.btnAnalyzeExhibit = New System.Windows.Forms.Button()
+        Me.BtnClear = New System.Windows.Forms.Button()
+        Me.NumericUpDown1 = New System.Windows.Forms.NumericUpDown()
         Me.DataGridView1 = New System.Windows.Forms.DataGridView()
         Me.Column1 = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.Column2 = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.Column3 = New System.Windows.Forms.DataGridViewTextBoxColumn()
         Me.Column4 = New System.Windows.Forms.DataGridViewTextBoxColumn()
-        CType(Me.numPrice, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -78,19 +78,19 @@ Partial Class Form1
         Me.Label4.TabIndex = 3
         Me.Label4.Text = "Price"
         '
-        'txtTitle
+        'TextBox1
         '
-        Me.txtTitle.Location = New System.Drawing.Point(27, 83)
-        Me.txtTitle.Name = "txtTitle"
-        Me.txtTitle.Size = New System.Drawing.Size(100, 20)
-        Me.txtTitle.TabIndex = 4
+        Me.TextBox1.Location = New System.Drawing.Point(27, 83)
+        Me.TextBox1.Name = "TextBox1"
+        Me.TextBox1.Size = New System.Drawing.Size(100, 20)
+        Me.TextBox1.TabIndex = 4
         '
-        'txtArtist
+        'TextBox2
         '
-        Me.txtArtist.Location = New System.Drawing.Point(183, 83)
-        Me.txtArtist.Name = "txtArtist"
-        Me.txtArtist.Size = New System.Drawing.Size(100, 20)
-        Me.txtArtist.TabIndex = 5
+        Me.TextBox2.Location = New System.Drawing.Point(183, 83)
+        Me.TextBox2.Name = "TextBox2"
+        Me.TextBox2.Size = New System.Drawing.Size(100, 20)
+        Me.TextBox2.TabIndex = 5
         '
         'ComboBox1
         '
@@ -109,30 +109,30 @@ Partial Class Form1
         Me.btnAddArtwork.Text = "Add Artwork"
         Me.btnAddArtwork.UseVisualStyleBackColor = True
         '
-        'Button2
+        'btnAnalyzeExhibit
         '
-        Me.Button2.Location = New System.Drawing.Point(648, 68)
-        Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(108, 23)
-        Me.Button2.TabIndex = 8
-        Me.Button2.Text = "Analyze Exhibit"
-        Me.Button2.UseVisualStyleBackColor = True
+        Me.btnAnalyzeExhibit.Location = New System.Drawing.Point(648, 68)
+        Me.btnAnalyzeExhibit.Name = "btnAnalyzeExhibit"
+        Me.btnAnalyzeExhibit.Size = New System.Drawing.Size(108, 23)
+        Me.btnAnalyzeExhibit.TabIndex = 8
+        Me.btnAnalyzeExhibit.Text = "Analyze Exhibit"
+        Me.btnAnalyzeExhibit.UseVisualStyleBackColor = True
         '
-        'Button3
+        'BtnClear
         '
-        Me.Button3.Location = New System.Drawing.Point(666, 97)
-        Me.Button3.Name = "Button3"
-        Me.Button3.Size = New System.Drawing.Size(75, 23)
-        Me.Button3.TabIndex = 9
-        Me.Button3.Text = "Clear"
-        Me.Button3.UseVisualStyleBackColor = True
+        Me.BtnClear.Location = New System.Drawing.Point(666, 97)
+        Me.BtnClear.Name = "BtnClear"
+        Me.BtnClear.Size = New System.Drawing.Size(75, 23)
+        Me.BtnClear.TabIndex = 9
+        Me.BtnClear.Text = "Clear"
+        Me.BtnClear.UseVisualStyleBackColor = True
         '
-        'numPrice
+        'NumericUpDown1
         '
-        Me.numPrice.Location = New System.Drawing.Point(506, 83)
-        Me.numPrice.Name = "numPrice"
-        Me.numPrice.Size = New System.Drawing.Size(120, 20)
-        Me.numPrice.TabIndex = 12
+        Me.NumericUpDown1.Location = New System.Drawing.Point(506, 83)
+        Me.NumericUpDown1.Name = "NumericUpDown1"
+        Me.NumericUpDown1.Size = New System.Drawing.Size(120, 20)
+        Me.NumericUpDown1.TabIndex = 12
         '
         'DataGridView1
         '
@@ -170,20 +170,20 @@ Partial Class Form1
         Me.BackColor = System.Drawing.Color.MistyRose
         Me.ClientSize = New System.Drawing.Size(800, 450)
         Me.Controls.Add(Me.DataGridView1)
-        Me.Controls.Add(Me.numPrice)
-        Me.Controls.Add(Me.Button3)
-        Me.Controls.Add(Me.Button2)
+        Me.Controls.Add(Me.NumericUpDown1)
+        Me.Controls.Add(Me.BtnClear)
+        Me.Controls.Add(Me.btnAnalyzeExhibit)
         Me.Controls.Add(Me.btnAddArtwork)
         Me.Controls.Add(Me.ComboBox1)
-        Me.Controls.Add(Me.txtArtist)
-        Me.Controls.Add(Me.txtTitle)
+        Me.Controls.Add(Me.TextBox2)
+        Me.Controls.Add(Me.TextBox1)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.Label3)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Label1)
         Me.Name = "Form1"
         Me.Text = "Form1"
-        CType(Me.numPrice, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.NumericUpDown1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
@@ -194,13 +194,13 @@ Partial Class Form1
     Friend WithEvents Label2 As Label
     Friend WithEvents Label3 As Label
     Friend WithEvents Label4 As Label
-    Friend WithEvents txtTitle As TextBox
-    Friend WithEvents txtArtist As TextBox
+    Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents TextBox2 As TextBox
     Friend WithEvents ComboBox1 As ComboBox
     Friend WithEvents btnAddArtwork As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents numPrice As NumericUpDown
+    Friend WithEvents btnAnalyzeExhibit As Button
+    Friend WithEvents BtnClear As Button
+    Friend WithEvents NumericUpDown1 As NumericUpDown
     Friend WithEvents DataGridView1 As DataGridView
     Friend WithEvents Column1 As DataGridViewTextBoxColumn
     Friend WithEvents Column2 As DataGridViewTextBoxColumn
